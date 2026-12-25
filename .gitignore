@@ -1,0 +1,29 @@
+# React
+node_modules/
+dist/
+.vite/
+
+# Spring Boot
+target/
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Unnecessary files
+__MACOSX/
+.DS_Store
+Thumbs.db
+*.zip
